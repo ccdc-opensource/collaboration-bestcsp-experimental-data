@@ -1,0 +1,4 @@
+Identifier,Property,Value (Angstrom^3),Value/Z (Angstrom^3),Std,N,Temperature (K),Name,Reference,Comment
+1,Cell volume of form III,5115.35,426.2791667,,,293.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+2,Cell volume of form III,5144.68,428.7233333,,,324.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+3,Cell volume of form III,5180.15,431.6791667,,,365.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
