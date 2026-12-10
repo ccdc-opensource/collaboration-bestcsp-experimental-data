@@ -1,4 +1,6 @@
-Identifier,Property,Value (Angstrom^3),Value/Z (Angstrom^3),Std,N,Temperature (K),Name,Reference,Comment
-1,Cell volume of form II,1737.67,434.4175,,,385.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
-2,Cell volume of form II,1760.66,440.165,,,426.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
-3,Cell volume of form II,1781.74,445.435,,,477.15,"","Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+KOSSIY01,,,,,,,
+Identifier,Property,Value (Angstrom^3),Std,N,Name,Reference,Comment
+1, Unit Cell Volume @  385.15 K,1737.67,,,,"Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+2, Unit Cell Volume @  426.15 K,1760.66,,,,"Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+3, Unit Cell Volume @  477.15 K,1781.74,,,,"Bachelor intern, Université de Rouen, 2026",Calculated values from fit
+4, Unit Cell Volume @  383 K,1724.9,,1,,10.1021/jacs.4c05559, generated automatically; check temperature etc.
