@@ -1,0 +1,12 @@
+Identifier,Property              ,Value (Degrees),Std,N,Name,Reference,Comment
+1, Unit cell gamma @150K,71.101,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+2, Unit cell gamma @165K,71.0902,0.0019,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+3, Unit cell gamma @180K,71.063,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+4, Unit cell gamma @195K,71.055,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+5, Unit cell gamma @210K,71.049,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+6, Unit cell gamma @225K,71.052,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+7, Unit cell gamma @240K,71.042,0.003,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+8, Unit cell gamma @255K,71.000,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+9, Unit cell gamma @270K,70.999,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+10, Unit cell gamma @285K,71.033,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+11, Unit cell gamma @300K,71.069,0.005,1,Martyna Peczek,Unpublished experimental data,SC-XRD
