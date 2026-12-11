@@ -1,3 +1,4 @@
+KOSSIY01,,,,,,,
 Identifier,Property,Value (kJ/mol),Std,N,Name,Reference,Comment
-1,Enthalpy of fusion of form II,34.01,1.58,8,"","Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min, possible decomposition"
-2,Enthalpy of fusion of form II,32.27,1.58,7,"","Bachelor intern, Université de Rouen, 2026","Measurement values, 5 K/min, possible decomposition"
+1,Enthalpy of fusion of form II,34.01,1.58,8,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min, possible decomposition"
+2,Enthalpy of fusion of form II,32.27,1.58,7,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 5 K/min, possible decomposition"

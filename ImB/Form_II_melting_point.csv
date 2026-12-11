@@ -1,3 +1,4 @@
+KOSSIY01,,,,,,,
 Identifier,Property,Value (K),Std,N,Name,Reference,Comment
 1,Melting point,508.35,0.3,,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min"
 2,Melting point,508.75,0.3,,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min"
@@ -12,5 +13,5 @@ Identifier,Property,Value (K),Std,N,Name,Reference,Comment
 11,Melting point,507.85,0.5,,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 5 K/min"
 12,Melting point,508.25,,,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 20 K/min"
 13,Melting point,507.65,,,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 2 K/min"
-14,Melting point,507.85,0.6,8,"","Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min, possible decomposition"
-15,Melting point,507.85,0.4,7,"","Bachelor intern, Université de Rouen, 2026","Measurement values, 5 K/min, possible decomposition"
+14,Melting point,507.85,0.6,8,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 10 K/min, possible decomposition"
+15,Melting point,507.85,0.4,7,,"Bachelor intern, Université de Rouen, 2026","Measurement values, 5 K/min, possible decomposition"
