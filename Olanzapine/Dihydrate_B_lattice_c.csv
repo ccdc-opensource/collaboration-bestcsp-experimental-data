@@ -1,0 +1,12 @@
+Identifier,Property              ,Value (Angstrom),Std,N,Name,Reference,Comment
+1, Unit cell c @150K,14.40096,0.00013,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+2, Unit cell c @165K,14.41368,0.00014,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+3, Unit cell c @180K,14.42738,0.00014,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+4, Unit cell c @195K,14.44006,0.00014,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+5, Unit cell c @210K,14.45373,0.00014,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+6, Unit cell c @225K,14.46727,0.00015,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+7, Unit cell c @240K,14.47951,0.00015,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+8, Unit cell c @255K,14.49337,0.00015,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+9, Unit cell c @270K,14.50488,0.00016,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+10, Unit cell c @285K,14.51527,0.00016,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+11, Unit cell c @300K,14.52184,0.00018,1,Martyna Peczek,Unpublished experimental data,SC-XRD

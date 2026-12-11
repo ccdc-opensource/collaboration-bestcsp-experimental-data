@@ -1,0 +1,12 @@
+Identifier,Property              ,Value (Degrees),Std,N,Name,Reference,Comment
+1, Unit cell beta @150K,62.632,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+2, Unit cell beta @165K,62.6036,0.0018,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+3, Unit cell beta @180K,62.551,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+4, Unit cell beta @195K,62.508,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+5, Unit cell beta @210K,62.471,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+6, Unit cell beta @225K,62.437,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+7, Unit cell beta @240K,62.406,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+8, Unit cell beta @255K,62.354,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+9, Unit cell beta @270K,62.333,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+10, Unit cell beta @285K,62.291,0.003,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+11, Unit cell beta @300K,62.245,0.005,1,Martyna Peczek,Unpublished experimental data,SC-XRD

@@ -1,0 +1,12 @@
+Identifier,Property              ,Value (Angstrom^3),Std,N,Name,Reference,Comment
+1, Unit cell volume @150K,883.25,0.03,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+2, Unit cell volume @165K,885.13,0.03,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+3, Unit cell volume @180K,886.69,0.03,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+4, Unit cell volume @195K,888.86,0.04,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+5, Unit cell volume @210K,890.76,0.03,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+6, Unit cell volume @225K,892.69,0.03,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+7, Unit cell volume @240K,894.98,0.04,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+8, Unit cell volume @255K,897.05,0.06,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+9, Unit cell volume @270K,899.09,0.06,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+10, Unit cell volume @285K,901.58,0.06,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+11, Unit cell volume @300K,904.00,0.07,1,Martyna Peczek,Unpublished experimental data,SC-XRD

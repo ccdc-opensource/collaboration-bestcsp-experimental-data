@@ -1,0 +1,12 @@
+Identifier,Property              ,Value (Degrees),Std,N,Name,Reference,Comment
+1, Unit cell alpha @150K,84.6656,0.0017,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+2, Unit cell alpha @165K,84.6557,0.0014,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+3, Unit cell alpha @180K,84.6325,0.0018,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+4, Unit cell alpha @195K,84.6222,0.0019,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+5, Unit cell alpha @210K,84.6008,0.0017,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+6, Unit cell alpha @225K,84.6252,0.0017,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+7, Unit cell alpha @240K,84.613,0.002,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+8, Unit cell alpha @255K,84.597,0.003,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+9, Unit cell alpha @270K,84.620,0.003,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+10, Unit cell alpha @285K,84.608,0.003,1,Martyna Peczek,Unpublished experimental data,SC-XRD
+11, Unit cell alpha @300K,84.593,0.004,1,Martyna Peczek,Unpublished experimental data,SC-XRD
