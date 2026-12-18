@@ -1,0 +1,12 @@
+MENSEE01,,,,,,,
+Identifier,Property,Value Angstrom^3,Std,N,Name,Reference,Comment
+1,unit cell volume/Z @ 100   K,182.1475,0.0175, ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+2,unit cell volume/Z @ 150   K,183.93,0.02,     ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+3,unit cell volume/Z @ 200   K,186.045,0.0175,  ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+4,unit cell volume/Z @ 250   K,188.1325,0.02,   ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+5,unit cell volume/Z @ 295   K,190.195,0.0175,  ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+6,unit cell volume/Z @ 350   K,192.715,0.02,    ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+7,unit cell volume/Z @ 373.3 K,193.7425,0.02,   ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+8,unit cell volume/Z @ 396.5 K,194.8575,0.02,   ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1538",Measurement values 
+9,unit cell volume/Z @ 405.7 K,195.35,0.0175,   ,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1539",Measurement values 
+10,unit cell volume/Z @415   K,195.7675,0.0175,,Maria Barrio,"J. Pharm. Sci. 2017, 106, 1540",Measurement values 
