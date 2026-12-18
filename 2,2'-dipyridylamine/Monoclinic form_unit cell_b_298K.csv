@@ -1,0 +1,3 @@
+DPYRAM02
+Identifier,Property,Value (Angstrom),Std,N,Name,Reference,Comment,,
+1,lattice parameter b @298K,8.12740,0.00010,,Lidija,Barcelona tracker meeting 07/07/2026,"There should be a zero at the end of the value, as well as at the end of the Std. Excell deleted them. The value is 8.12740 and the Std is 0.00010.",,
